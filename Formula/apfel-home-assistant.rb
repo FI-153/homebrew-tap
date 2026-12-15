@@ -1,8 +1,8 @@
 class ApfelHomeAssistant < Formula
   desc "Run apfel pre-configured as a Home Assistant conversation backend"
   homepage "https://github.com/FI-153/apfel-home-assistant"
-  url "https://github.com/FI-153/apfel-home-assistant/releases/download/v1.1.1/apfel-home-assistant-1.1.1.tar.gz"
-  sha256 "b3bfa6da33c9c732487be90cb8d417a10f523d41abe4ba60ea1893e199ee3225"
+  url "https://github.com/FI-153/apfel-home-assistant/releases/download/v2.0.1/apfel-home-assistant-2.0.1.tar.gz"
+  sha256 "d6b4405f2130078fc535db6921b4691aebfe22f4bcfdb146181c0468a957c70a"
   license "MIT"
 
   depends_on "apfel"
