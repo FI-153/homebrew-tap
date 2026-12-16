@@ -3,9 +3,9 @@ class WyomingAppleSpeech < Formula
 
   desc "Wyoming STT + TTS server backed by Apple's Speech framework and Siri voices"
   homepage "https://github.com/FI-153/wyoming-apple-speech"
-  url "https://github.com/FI-153/wyoming-apple-speech/releases/download/v2.0.4/wyoming-apple-speech-2.0.4.tar.gz"
-  version "2.0.4"
-  sha256 "e78dbcd4d0d01dcc63b0b75ff3aef43a124b5d055e45ed41a0f25fce2ef04c6a"
+  url "https://github.com/FI-153/wyoming-apple-speech/releases/download/v2.0.5/wyoming-apple-speech-2.0.5.tar.gz"
+  version "2.0.5"
+  sha256 "00b99597f99a65f7c78354afad5be90578f78e1838206d0eeb94207de03c25a2"
   license "MIT"
 
   depends_on macos: :sequoia
