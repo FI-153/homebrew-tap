@@ -1,8 +1,8 @@
 class ApfelHomeAssistant < Formula
   desc "Run apfel pre-configured as a Home Assistant conversation backend"
   homepage "https://github.com/FI-153/apfel-home-assistant"
-  url "https://github.com/FI-153/apfel-home-assistant/releases/download/v2.0.1/apfel-home-assistant-2.0.1.tar.gz"
-  sha256 "d6b4405f2130078fc535db6921b4691aebfe22f4bcfdb146181c0468a957c70a"
+  url "https://github.com/FI-153/apfel-home-assistant/releases/download/v2.1.0/apfel-home-assistant-2.1.0.tar.gz"
+  sha256 "1737bb8dc0eac70018e03736d8dac0ba4a70ff694b85dec43ba1bd79aea01403"
   license "MIT"
 
   depends_on "apfel"
@@ -41,6 +41,12 @@ class ApfelHomeAssistant < Formula
       Settings -> Devices & services -> Add integration.
 
       Details: apfel-home-assistant show-config
+
+      Optional web search:
+        apfel-home-assistant web-search on
+
+      Step-by-step setup for every mode:
+        https://fi-153.github.io/apfel-home-assistant/
     EOS
   end
 
